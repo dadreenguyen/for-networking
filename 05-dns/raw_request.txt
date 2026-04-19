@@ -1,0 +1,52 @@
+
+====================================== zing.vn ======================================
+Request:
+    <Ether  dst=04:2a:e2:36:a1:c8 src=00:0c:29:2d:61:64 type=IPv4 |
+        <IP  version=4 ihl=5 tos=0x0 len=64 id=8454 flags=DF frag=0 ttl=64 proto=udp chksum=0xa871 src=172.16.43.1 dst=172.16.238.19 |
+            <UDP  sport=46019 dport=domain len=44 chksum=0x7173 |
+                <DNS  id=35201 qr=0 opcode=QUERY aa=0 tc=0 rd=1 ra=0 z=0 ad=0 cd=0 rcode=ok qdcount=1 ancount=0 nscount=0 arcount=1 an=None ns=None
+                    qd=<DNSQR  qname='zing.vn.' qtype=A qclass=IN |>
+                    ar=<DNSRROPT  rrname='.' type=OPT rclass=512 extrcode=0 version=0 z=0 rdlen=None |> |
+                >
+            >
+        >
+    >
+
+Response:
+    <Ether  dst=00:0c:29:2d:61:64 src=04:2a:e2:36:a1:c8 type=IPv4 |
+        <IP  version=4 ihl=5 tos=0x0 len=80 id=54113 flags=DF frag=0 ttl=61 proto=udp chksum=0xf905 src=172.16.238.19 dst=172.16.43.1 |
+            <UDP  sport=domain dport=46019 len=60 chksum=0x8088 |
+                <DNS  id=35201 qr=1 opcode=QUERY aa=0 tc=0 rd=1 ra=1 z=0 ad=0 cd=0 rcode=ok qdcount=1 ancount=1 nscount=0 arcount=1 ns=None
+                    qd=<DNSQR  qname='zing.vn.' qtype=A qclass=IN |>
+                    an=<DNSRR  rrname='zing.vn.' type=A rclass=IN ttl=15 rdlen=None rdata=118.102.1.119 |>
+                    ar=<DNSRROPT  rrname='.' type=OPT rclass=512 extrcode=0 version=0 z=0 rdlen=None |> |
+                >
+            >
+        >
+    >
+
+====================================== apple.com ======================================
+Request:
+    <Ether  dst=04:2a:e2:36:a1:c8 src=00:0c:29:2d:61:64 type=IPv4 |
+        <IP  version=4 ihl=5 tos=0x0 len=66 id=34552 flags=DF frag=0 ttl=64 proto=udp chksum=0x427d src=172.16.43.1 dst=172.16.238.19 |
+            <UDP  sport=37782 dport=domain len=46 chksum=0x7175 |
+                <DNS  id=60692 qr=0 opcode=QUERY aa=0 tc=0 rd=1 ra=0 z=0 ad=0 cd=0 rcode=ok qdcount=1 ancount=0 nscount=0 arcount=1 an=None ns=None
+                    qd=<DNSQR  qname='apple.com.' qtype=A qclass=IN |>
+                    ar=<DNSRROPT  rrname='.' type=OPT rclass=512 extrcode=0 version=0 z=0 rdlen=None |> |
+                >
+            >
+        >
+    >
+
+Response:
+    <Ether  dst=00:0c:29:2d:61:64 src=04:2a:e2:36:a1:c8 type=IPv4 |
+        <IP  version=4 ihl=5 tos=0x0 len=82 id=45291 flags=DF frag=0 ttl=61 proto=udp chksum=0x1b7a src=172.16.238.19 dst=172.16.43.1 |
+            <UDP  sport=domain dport=37782 len=62 chksum=0x946 |
+                <DNS  id=60692 qr=1 opcode=QUERY aa=0 tc=0 rd=1 ra=1 z=0 ad=0 cd=0 rcode=ok qdcount=1 ancount=1 nscount=0 arcount=1 ns=None
+                    qd=<DNSQR  qname='apple.com.' qtype=A qclass=IN |>
+                    an=<DNSRR  rrname='apple.com.' type=A rclass=IN ttl=15 rdlen=None rdata=17.253.144.10 |>
+                    ar=<DNSRROPT  rrname='.' type=OPT rclass=512 extrcode=0 version=0 z=0 rdlen=None |> |
+                >
+            >
+        >
+    >
